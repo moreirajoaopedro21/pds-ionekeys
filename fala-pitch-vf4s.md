@@ -4,44 +4,46 @@ Tempo sugerido: 4 a 5 minutos no total.
 
 ## 1. VF4S
 
-“Nós somos a equipe do VF4S, Voice Filter For Streamers. A proposta é trazer a conversão de voz para o fluxo que o streamer já conhece: o OBS. Em vez de tratar a voz como uma ferramenta separada, queremos que ela faça parte da própria produção da live.”
+“Nós somos a equipe do VF4S, Voice Filter For Streamers. Nossa ideia é simples: permitir que um streamer mude a própria voz sem sair do OBS, que já é o programa usado para montar e transmitir a live.”
 
 ## 2. Equipe
 
-“Este projeto foi desenvolvido por João Pedro Moreira, João Victor Costa, João Victor Lima, Murilo Tamura e Antônio Lucas Moreira. A equipe reuniu pesquisa de mercado, requisitos, arquitetura, implementação e validação para transformar a ideia em uma solução demonstrável.”
+“O projeto foi desenvolvido por João Pedro Moreira, João Victor Costa, João Victor Lima, Murilo Tamura e Antônio Lucas Moreira. Nós juntamos pesquisa, planejamento, desenvolvimento e testes para chegar a uma primeira versão demonstrável.”
 
 ## 3. Problema
 
-“Hoje, para mudar a voz numa transmissão, é comum depender de um aplicativo extra, de um microfone virtual e de roteamento entre programas. Isso torna o caminho do áudio mais frágil: se uma configuração falhar, a live é afetada. Nossa dor central é exatamente essa: a voz não deveria se perder no caminho.”
+“Hoje, mudar a voz normalmente exige abrir outro aplicativo, criar um microfone virtual e ligar tudo ao OBS. Quanto mais etapas existem, maior a chance de configurar algo errado ou o áudio falhar no momento da live. A gente quer encurtar esse caminho.”
 
 ## 4. Proposta
 
-“A nossa resposta é reduzir a experiência a uma fonte, um filtro e um fluxo. O usuário parte da fonte de áudio que já usa no OBS, adiciona o VF4S como filtro, escolhe a configuração e testa o resultado antes de entrar ao vivo.”
+“Com o VF4S, o streamer escolhe o microfone que já usa, adiciona um filtro e testa a voz dentro do próprio OBS. Em vez de montar uma cadeia de programas, ele configura a mudança de voz no mesmo lugar onde prepara a transmissão.”
 
 ## 5. Público
 
-“O foco principal são streamers que interpretam personagens, principalmente em conteúdo de jogos e roleplay. Também atendemos comunidades de roleplay que produzem conteúdo e criadores que gravam vídeos, esquetes ou narrações no OBS. Não é uma promessa de funcionar em todo aplicativo; é uma solução especializada para quem já produz dentro do OBS.”
+“Nosso foco são streamers que usam voz para interpretar personagens, principalmente em jogos e roleplay. Também pensamos em quem grava vídeos, esquetes ou narrações. Não estamos prometendo uma ferramenta para qualquer aplicativo: o foco é quem já produz conteúdo no OBS.”
 
-## 6. Arquitetura
+## 6. Como o sistema funciona
 
-“A fonte de áudio entra no filtro nativo do OBS. O plugin, escrito em C/C++, faz a integração com o OBS e controla o fluxo. A conversão RVC roda em um worker local em Python, separado do OBS, e a saída convertida retorna para a live ou gravação. Essa separação evita colocar o processamento do modelo diretamente no callback de áudio.”
+“O plugin é a ponte entre o OBS e a tecnologia que muda a voz. Ele recebe o áudio do microfone dentro do OBS, manda esse áudio para um processo local que faz a conversão e devolve o resultado para a transmissão ou gravação. Em termos simples: ele coloca a mudança de voz dentro do fluxo normal da live.”
 
 ## 7. O que precisa ser bom
 
-“A tecnologia por si só não basta. O usuário precisa conseguir configurar o filtro com clareza, manter áudio contínuo, instalar a solução sem preparar um ambiente de desenvolvimento e usar modelos com origem e licença documentadas. São esses pontos que tornam a solução confiável para uma live.”
+“Para isso ser útil de verdade, não basta a voz mudar. A configuração precisa ser fácil de entender, o áudio precisa continuar saindo sem travar, a instalação precisa ser simples e os modelos de voz usados precisam ter origem e licença claras.”
 
-## 8. O que acontece por trás do filtro
+## 8. O que o VF4S faz
 
-“Aqui temos a interface real do VF4S funcionando dentro do OBS. Primeiro, o usuário escolhe um modelo RVC no formato `.pth`; o arquivo `.index` é opcional e pode auxiliar a conversão. O HuBERT extrai características da fala, como uma representação do conteúdo que foi dito. O RMVPE estima o pitch, ou F0, que é a frequência fundamental da voz. Com essas informações, o modelo RVC produz a voz convertida. Hoje o worker usa PyTorch em CPU, então é importante testar a cena e reservar recursos para o OBS antes de iniciar a live.”
+“Esta é a tela real do filtro dentro do OBS. O RVC é uma tecnologia de machine learning que aprende o padrão de uma voz e consegue transformar outra voz mantendo o que a pessoa está falando. O papel do plugin VF4S é fazer essa conexão: ele pega a voz do microfone, envia para o RVC e devolve a voz transformada para o OBS.”
+
+“O HuBERT e o RMVPE são recursos internos que ajudam o RVC a entender, respectivamente, o conteúdo da fala e o tom da voz. O processamento acontece localmente no computador. Nesta versão, ele roda pela CPU; por isso é importante testar a cena antes de iniciar uma live.”
 
 ## 9. Validação
 
-“A próxima etapa é validar a proposta com evidências. Queremos observar se o filtro no OBS é mais simples do que usar um microfone virtual, se pessoas conseguem instalar e testar a ferramenta seguindo a documentação, e se qualidade, continuidade e latência são adequadas no equipamento avaliado. Também precisamos entender se o valor entregue justifica suporte e atualizações.”
+“Agora precisamos testar se essa proposta funciona na prática. Vamos observar se o filtro é mais simples que usar microfone virtual, se as pessoas conseguem instalar e usar a ferramenta com a documentação e se o áudio fica bom o bastante no computador testado.”
 
 ## 10. Plano de execução
 
-“O trabalho segue três momentos: consolidar requisitos e arquitetura, construir plugin, comunicação e worker, e por fim medir e refinar com testes de desempenho, usabilidade e documentação. Cada entrega precisa de um critério de aceite; não basta apenas o código existir.”
+“O plano tem três momentos: definir bem o que o produto deve fazer, construir a integração com o OBS e, por fim, testar e melhorar. Cada etapa precisa deixar uma evidência clara de que funcionou; não basta só escrever o código.”
 
 ## 11. Encerramento
 
-“Em resumo, o VF4S quer colocar a voz do personagem no lugar certo: diretamente no fluxo do OBS. A demonstração que vamos fazer agora é de uma fonte de áudio entrando no filtro e saindo convertida, sempre deixando claras as limitações e as condições de teste.”
+“Em resumo, o VF4S coloca a mudança de voz no lugar onde o streamer já trabalha: dentro do OBS. Agora vamos mostrar uma fonte de áudio entrando no filtro e saindo com a voz convertida.”
