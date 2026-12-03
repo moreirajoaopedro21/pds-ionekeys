@@ -1,0 +1,90 @@
+{
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "language": "Português brasileiro",
+  "goal": "Pitch VF4S para leigos, claro e com pouco texto",
+  "deck_context": "VF4S é filtro de áudio no OBS para usar conversão de voz RVC com modelo previamente treinado. Não prometer performance ou aceleração.",
+  "style": "Igual à amostra: preto, branco e laranja, títulos grandes, tipografia forte, ícones simples, pouco texto e espaço livre.",
+  "approved_style_reference": {
+    "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+    "role": "referência de estilo"
+  },
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "slides": [
+    {
+      "number": 3,
+      "title": "MUDAR A VOZ PODE SER COMPLICADO",
+      "role": "slide de pitch didático",
+      "key_points": [
+        "OUTRO PROGRAMA",
+        "MAIS ETAPAS PARA CONFIGURAR O ÁUDIO"
+      ],
+      "layout": "Microfone, programa adicional e OBS ligados por setas.",
+      "constraints": [
+        "Pouco texto; português correto; renderizar textos exatamente sem outros textos; fundo preto e destaques branco e laranja."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "PARA QUEM É O VF4S?",
+      "role": "slide de pitch didático",
+      "key_points": [
+        "STREAMERS",
+        "CRIADORES DE CONTEÚDO"
+      ],
+      "layout": "Ilustre streamers e criadores de conteúdo com ícones simples; não repetir lista de produções.",
+      "constraints": [
+        "Pouco texto; português correto; renderizar textos exatamente sem outros textos; fundo preto e destaques branco e laranja."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "O QUE É RVC?",
+      "role": "slide de pitch didático",
+      "key_points": [
+        "RETRIEVAL-BASED VOICE CONVERSION",
+        "CONVERSÃO DE VOZ COM IA",
+        "TIMBRE É O QUE TORNA UMA VOZ RECONHECÍVEL"
+      ],
+      "layout": "Um diagrama visual de voz, modelo e voz transformada, subtítulo legível.",
+      "constraints": [
+        "Pouco texto; português correto; renderizar textos exatamente sem outros textos; fundo preto e destaques branco e laranja."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "COMO O VF4S USA O RVC?",
+      "role": "slide de pitch didático",
+      "key_points": [
+        "1. ADICIONE O FILTRO NO OBS",
+        "2. ESCOLHA UM MODELO DE VOZ",
+        "3. FALE E TESTE A VOZ CONVERTIDA"
+      ],
+      "layout": "Três passos com ícones de filtro, modelo e microfone, sem pressupor que modelo seja treinado no uso.",
+      "constraints": [
+        "Pouco texto; português correto; renderizar textos exatamente sem outros textos; fundo preto e destaques branco e laranja."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "ONDE ESSA VOZ PODE APARECER?",
+      "role": "slide de pitch didático",
+      "key_points": [
+        "TRANSMISSÕES PELO OBS",
+        "GRAVAÇÕES FEITAS NO OBS"
+      ],
+      "layout": "Mostre OBS enviando áudio para transmissão ou gravação, sem afirmar uso em outros aplicativos.",
+      "constraints": [
+        "Pouco texto; português correto; renderizar textos exatamente sem outros textos; fundo preto e destaques branco e laranja."
+      ]
+    }
+  ]
+}

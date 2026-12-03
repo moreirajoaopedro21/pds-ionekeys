@@ -1,0 +1,214 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_03",
+      "number": 3,
+      "title": "MUDAR A VOZ PODE SER COMPLICADO",
+      "job": "prompts/slide_03.json",
+      "out": "origin_image/slide_03.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/melhora3",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_03.json",
+        "prompt_sha256": "699b27a268dd309326d1ecf7fdc1e0ddd16707c8ea71b46cb883eda9eb4832f7",
+        "dispatched_at": "2026-12-03T04:10:26Z"
+      },
+      "result": {
+        "agent_id": "/root/melhora3",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a18-76e0-7f52-8fff-9ad729f9869e/exec-04949471-1b8c-46d1-8d1b-79d859f2f70a.png",
+        "selected_source_sha256": "948396f8439824fee13d93f1a6e2b1bb939739719a282a5156f790b9d52bc5da",
+        "final_image": "origin_image/slide_03.png",
+        "final_image_sha256": "948396f8439824fee13d93f1a6e2b1bb939739719a282a5156f790b9d52bc5da",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T04:11:13Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_05",
+      "number": 5,
+      "title": "PARA QUEM É O VF4S?",
+      "job": "prompts/slide_05.json",
+      "out": "origin_image/slide_05.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/melhora5",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_05.json",
+        "prompt_sha256": "d5b14389e72645d4cec9634bce4956509fae995cb7ae72b71d1c830de3400bce",
+        "dispatched_at": "2026-12-03T04:10:27Z"
+      },
+      "result": {
+        "agent_id": "/root/melhora5",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a18-8a4b-74d2-953c-f5792d3fed8b/exec-95c1ebd6-c4ce-4ea9-ba4a-62e654e4c133.png",
+        "selected_source_sha256": "4aaae98efac2109e194a4505ac53e9bc4887fe50087e0f92bb745681f1a423ac",
+        "final_image": "origin_image/slide_05.png",
+        "final_image_sha256": "4aaae98efac2109e194a4505ac53e9bc4887fe50087e0f92bb745681f1a423ac",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T04:11:45Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_06",
+      "number": 6,
+      "title": "O QUE É RVC?",
+      "job": "prompts/slide_06.json",
+      "out": "origin_image/slide_06.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/melhora6",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_06.json",
+        "prompt_sha256": "b1671e72adccb50ee9b145f34f93cdf30181d6cee72fbfc0e9fc34c76b525f27",
+        "dispatched_at": "2026-12-03T04:10:27Z"
+      },
+      "result": {
+        "agent_id": "/root/melhora6",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a18-9cee-7951-bc56-6ffa1aef5f9c/exec-9bad5018-10d9-4cea-bfa9-5aa8a2b0bb68.png",
+        "selected_source_sha256": "3de93abcf88dd67e005983d579ed2402df9a39cc21263bd6e8a87713ac23b0ea",
+        "final_image": "origin_image/slide_06.png",
+        "final_image_sha256": "3de93abcf88dd67e005983d579ed2402df9a39cc21263bd6e8a87713ac23b0ea",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Modelo treinado e definição de timbre conferidos.",
+        "recorded_at": "2026-12-03T04:12:42Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_07",
+      "number": 7,
+      "title": "COMO O VF4S USA O RVC?",
+      "job": "prompts/slide_07.json",
+      "out": "origin_image/slide_07.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/melhora7",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_07.json",
+        "prompt_sha256": "acabe980a4074ec4ebde94fcdd4ff85d78046a3c2cf328a6a3651dc316e2077e",
+        "dispatched_at": "2026-12-03T04:11:12Z"
+      },
+      "result": {
+        "agent_id": "/root/melhora7",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a19-4381-7493-9c29-b4c9e3ab192c/exec-4ab6bde3-0df5-479f-826e-88afd2538eff.png",
+        "selected_source_sha256": "1c18bb75a697bf040a9a49ad5677dd1535a8aa8fa4b6a46e9dc04b24e44532a9",
+        "final_image": "origin_image/slide_07.png",
+        "final_image_sha256": "1c18bb75a697bf040a9a49ad5677dd1535a8aa8fa4b6a46e9dc04b24e44532a9",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T04:12:15Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_08",
+      "number": 8,
+      "title": "ONDE ESSA VOZ PODE APARECER?",
+      "job": "prompts/slide_08.json",
+      "out": "origin_image/slide_08.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/melhora8",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_08.json",
+        "prompt_sha256": "3a5dfe141d8f997287bf70b76f6f8b6c2b95a0e2aba920e1b651cadf3259cb40",
+        "dispatched_at": "2026-12-03T04:11:45Z"
+      },
+      "result": {
+        "agent_id": "/root/melhora8",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a19-7c63-7630-9361-4e696a3ca99f/exec-93aafd70-8ad8-4aa8-83fa-1bdc58912ae4.png",
+        "selected_source_sha256": "2c9ccad85e2b42f9bbceaafc0bd8b5849c295342dfa69d5dd4d83f325b5a8d44",
+        "final_image": "origin_image/slide_08.png",
+        "final_image_sha256": "2c9ccad85e2b42f9bbceaafc0bd8b5849c295342dfa69d5dd4d83f325b5a8d44",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T04:12:43Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T04:12:43Z"
+}
