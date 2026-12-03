@@ -1,0 +1,50 @@
+{
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "language": "Português brasileiro",
+  "goal": "Pitch VF4S para leigos, claro e com pouco texto",
+  "deck_context": "VF4S é filtro de áudio no OBS para usar conversão de voz RVC com modelo previamente treinado. Não prometer performance ou aceleração.",
+  "style": "Igual à amostra: preto, branco e laranja, títulos grandes, tipografia forte, ícones simples, pouco texto e espaço livre.",
+  "approved_style_reference": {
+    "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+    "role": "referência de estilo"
+  },
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "slides": [
+    {
+      "number": 8,
+      "title": "UMA VOZ. VÁRIAS POSSIBILIDADES.",
+      "role": "benefício de uso",
+      "key_points": [
+        "TRANSMISSÕES AO VIVO",
+        "VÍDEOS GRAVADOS",
+        "HISTÓRIAS E PERSONAGENS"
+      ],
+      "layout": "Mostrar OBS no centro levando o áudio convertido a transmissão e gravação, ícones simples e elegantes. Não prometer uso em outros aplicativos, chamadas ou plataformas específicas.",
+      "constraints": [
+        "Texto exato, português correto, pouco texto, sem outros rótulos."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "SUA VOZ. SEU PERSONAGEM.",
+      "role": "encerramento",
+      "key_points": [
+        "VF4S",
+        "A CONVERSÃO DE VOZ DENTRO DO OBS."
+      ],
+      "layout": "Encerramento de pitch marcante e minimalista, grande tipografia e microfone com ondas, preto branco e laranja, design elegante, sem novos logotipos inventados.",
+      "constraints": [
+        "Texto exato, português correto, sem texto extra."
+      ]
+    }
+  ]
+}

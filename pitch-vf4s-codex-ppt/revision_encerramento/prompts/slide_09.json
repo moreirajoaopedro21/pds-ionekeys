@@ -1,0 +1,40 @@
+{
+  "slide": 9,
+  "title": "SUA VOZ. SEU PERSONAGEM.",
+  "prompt": "# Codex PPT Slide Image Prompt\n\n## Canvas\n{\n  \"type\": \"16:9 full-slide PowerPoint image\",\n  \"language\": \"Português brasileiro\",\n  \"slide_number\": 9,\n  \"render_slide_number\": false\n}\n\n## Deck Goal\nPitch VF4S para leigos, claro e com pouco texto\n\n## Required Background\n{\n  \"deck_context\": \"VF4S é filtro de áudio no OBS para usar conversão de voz RVC com modelo previamente treinado. Não prometer performance ou aceleração.\"\n}\n\n## Global Style\nIgual à amostra: preto, branco e laranja, títulos grandes, tipografia forte, ícones simples, pouco texto e espaço livre.\n\n## Input Images\n\n- Image 1: /run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png — referência de estilo\n\n\n## Slide\n{\n  \"number\": 9,\n  \"title\": \"SUA VOZ. SEU PERSONAGEM.\",\n  \"role\": \"encerramento\",\n  \"intent\": null\n}\n\n## Text\n{\n  \"title\": \"SUA VOZ. SEU PERSONAGEM.\",\n  \"key_points\": [\n    \"VF4S\",\n    \"A CONVERSÃO DE VOZ DENTRO DO OBS.\"\n  ],\n  \"speaker_focus\": null\n}\n\n## Layout\nEncerramento de pitch marcante e minimalista, grande tipografia e microfone com ondas, preto branco e laranja, design elegante, sem novos logotipos inventados.\n\n## Constraints\n[\n  \"Texto exato, português correto, sem texto extra.\"\n]\n\n## Style Reference Rule\nUse Image 1 as the approved sample-slide style reference. Match its palette, typography mood, density, texture, and overall visual identity. Do not copy its exact layout unless this slide's layout explicitly asks for it.\n\n## Input Image Handling Rules\nFor any input image marked as a strict input asset, include it visibly and preserve its content. Do not redraw, replace, relabel, or invent a similar figure. Scale and crop only as needed for composition while keeping the important labels, arrows, data, and relationships recognizable.\n\n## Universal Constraints\n- The final image itself must contain the title and key points.\n- Render Chinese text exactly and legibly; avoid garbled characters.\n- Keep the confirmed deck style consistent while varying layout by slide role.\n- No watermark, unrelated logo, or extra slide number.\n",
+  "out": "slide_09.png",
+  "input_images": [
+    {
+      "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+      "role": "referência de estilo"
+    }
+  ],
+  "requires_context_images": true,
+  "expected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "generation_contract": {
+    "must_use_selected_image_backend": true,
+    "must_match_sample_generation_method": true,
+    "forbidden_final_image_methods": [
+      "local drawing/rendering scripts",
+      "Pillow-generated slides",
+      "SVG/HTML/CSS/canvas screenshots",
+      "python-pptx/PptxGenJS/native PPT layout screenshots",
+      "manually composited text/image overlays"
+    ],
+    "must_return": [
+      "backend_used",
+      "selected_source",
+      "qa_note"
+    ]
+  }
+}

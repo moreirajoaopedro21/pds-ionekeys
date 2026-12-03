@@ -1,0 +1,58 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_09",
+      "number": 9,
+      "title": "DÊ VOZ À SUA CRIATIVIDADE.",
+      "job": "prompts/slide_09.json",
+      "out": "origin_image/slide_09.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_08.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/novo_final",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_09.json",
+        "prompt_sha256": "31053e5a26484e6f8ab02314631ec2d0dbeb572ae3b991fe6d6415a3d7941f71",
+        "dispatched_at": "2026-12-03T03:57:05Z"
+      },
+      "result": {
+        "agent_id": "/root/novo_final",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a0c-681c-7652-9ffe-a841e01bbdad/exec-b2c3dee7-c40c-49b1-80ce-25b0d2c13ea7.png",
+        "selected_source_sha256": "afa2d8e639777572cade6d3885b9da3665717b070ab5968bf0df6ebdb73bc2cc",
+        "final_image": "origin_image/slide_09.png",
+        "final_image_sha256": "afa2d8e639777572cade6d3885b9da3665717b070ab5968bf0df6ebdb73bc2cc",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:58:05Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T03:58:05Z"
+}

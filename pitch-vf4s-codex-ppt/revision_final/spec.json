@@ -1,0 +1,36 @@
+{
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "language": "Português brasileiro",
+  "goal": "Pitch VF4S para leigos, claro e com pouco texto",
+  "deck_context": "VF4S é filtro de áudio no OBS para usar conversão de voz RVC com modelo previamente treinado. Não prometer performance ou aceleração.",
+  "style": "Igual à amostra: preto, branco e laranja, títulos grandes, tipografia forte, ícones simples, pouco texto e espaço livre.",
+  "approved_style_reference": {
+    "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_08.png",
+    "role": "referência de estilo"
+  },
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "slides": [
+    {
+      "number": 9,
+      "title": "DÊ VOZ À SUA CRIATIVIDADE.",
+      "role": "encerramento de pitch",
+      "key_points": [
+        "VF4S",
+        "OBRIGADO!"
+      ],
+      "layout": "Encerramento marcante, editorial e minimalista, grande frase à esquerda e forma abstrata dinâmica de ondas sonoras laranjas à direita, fundo preto, bastante espaço negativo. Marca VF4S discreta no rodapé e OBRIGADO! legível. Não repetir ícone de microfone nem diagrama técnico.",
+      "constraints": [
+        "Português correto, texto exato, sem texto adicional, sem ícones genéricos nem fotos."
+      ]
+    }
+  ]
+}

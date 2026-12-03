@@ -35,3 +35,10 @@ Público: pessoas sem conhecimento técnico. Objetivo: mostrar o produto em uso 
 - O processamento atual usa a CPU; testar antes de entrar ao vivo, pois pode haver atraso ou falhas conforme a máquina.
 - Na fala, encerrar retomando o benefício: experimentar a voz de um personagem no OBS.
 - Papel: mostrar o uso e fechar com clareza; imagem real da interface como referência, se legível.
+
+## 8. Uma voz, várias possibilidades
+- Usar o áudio convertido em transmissões ao vivo e gravações feitas pelo OBS.
+- Criar histórias e interpretar personagens.
+
+## 9. Sua voz. Seu personagem.
+- Retomar o benefício e encerrar o pitch.

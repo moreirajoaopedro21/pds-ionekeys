@@ -28,4 +28,12 @@ Timbre é o que ajuda a gente a reconhecer uma voz e diferenciá-la de outra. O 
 
 O VF4S coloca essa conversão dentro do OBS. Depois de instalar o filtro e preparar os recursos necessários, a pessoa o adiciona à fonte de áudio e escolhe um modelo de voz já treinado. Ela fala ao microfone, o áudio é convertido no computador e volta ao OBS para a transmissão ou gravação.
 
-Na versão atual, a conversão usa o processador do computador. Dependendo da máquina, pode haver atraso ou falhas no áudio, então é importante testar a cena antes de entrar ao vivo. Assim, o VF4S permite experimentar uma voz de personagem no ambiente onde a pessoa já cria seu conteúdo.
+Na versão atual, a conversão usa o processador do computador. Dependendo da máquina, pode haver atraso ou falhas no áudio, então é importante testar a cena antes de entrar ao vivo. E onde essa voz pode ser usada?
+
+## Slide 8: Uma voz, várias possibilidades
+
+Como o filtro atua no áudio dentro do OBS, a voz convertida pode fazer parte tanto de uma transmissão ao vivo quanto de uma gravação feita por ele. Isso abre espaço para interpretar personagens em jogos, contar histórias e criar vídeos usando a mesma ferramenta em que o conteúdo é preparado.
+
+## Slide 9: Dê voz à sua criatividade
+
+O VF4S une a criatividade de quem interpreta à conversão de voz dentro do OBS. A proposta é que a pessoa possa dar voz ao seu personagem sem sair do ambiente em que já prepara seu conteúdo. Obrigado!

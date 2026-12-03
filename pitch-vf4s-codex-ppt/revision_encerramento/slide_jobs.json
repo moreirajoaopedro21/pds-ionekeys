@@ -1,0 +1,97 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_08",
+      "number": 8,
+      "title": "UMA VOZ. VÁRIAS POSSIBILIDADES.",
+      "job": "prompts/slide_08.json",
+      "out": "origin_image/slide_08.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/possibilidades",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_08.json",
+        "prompt_sha256": "92d3747f6ca5c9259c66819f5b6afcfeeae0c86b8dacaab92ed783713c6b2d33",
+        "dispatched_at": "2026-12-03T03:54:43Z"
+      },
+      "result": {
+        "agent_id": "/root/possibilidades",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a0a-27e3-7120-91fb-1347f46efe87/exec-c4e0f10b-1351-4166-977d-7758f1f236ff.png",
+        "selected_source_sha256": "123624f93c9afb955cd1178994f77f2ffbb2e330b77ab1cc6292e305aa5d9c5e",
+        "final_image": "origin_image/slide_08.png",
+        "final_image_sha256": "123624f93c9afb955cd1178994f77f2ffbb2e330b77ab1cc6292e305aa5d9c5e",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:55:44Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_09",
+      "number": 9,
+      "title": "SUA VOZ. SEU PERSONAGEM.",
+      "job": "prompts/slide_09.json",
+      "out": "origin_image/slide_09.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/fechamento",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_09.json",
+        "prompt_sha256": "d3c78ec84f419d05b2df9543f0059619e44972f35d59607c0e838eed6c693005",
+        "dispatched_at": "2026-12-03T03:54:44Z"
+      },
+      "result": {
+        "agent_id": "/root/fechamento",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a0a-3860-7c82-96dc-bd777e06d47b/exec-9b68ae26-4d6e-464e-8ab8-56f63e70ff8a.png",
+        "selected_source_sha256": "b4dabbdf331c28176fa8588671c592d1967e2bd38b2a16b96b9bbbe4c3279304",
+        "final_image": "origin_image/slide_09.png",
+        "final_image_sha256": "b4dabbdf331c28176fa8588671c592d1967e2bd38b2a16b96b9bbbe4c3279304",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:55:45Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T03:55:45Z"
+}
