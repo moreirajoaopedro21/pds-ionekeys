@@ -1,0 +1,37 @@
+{
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "language": "Português brasileiro",
+  "goal": "Pitch VF4S para leigos, claro e com pouco texto",
+  "deck_context": "VF4S é filtro de áudio no OBS para usar conversão de voz RVC com modelo previamente treinado. Não prometer performance ou aceleração.",
+  "style": "Igual à amostra: preto, branco e laranja, títulos grandes, tipografia forte, ícones simples, pouco texto e espaço livre.",
+  "approved_style_reference": {
+    "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+    "role": "referência de estilo"
+  },
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "slides": [
+    {
+      "number": 6,
+      "title": "O QUE É RVC?",
+      "role": "definição",
+      "key_points": [
+        "RETRIEVAL-BASED VOICE CONVERSION",
+        "TECNOLOGIA DE CONVERSÃO DE VOZ COM IA",
+        "USA UM MODELO TREINADO PARA APROXIMAR O TIMBRE DE OUTRA VOZ"
+      ],
+      "layout": "Recriar a composição visual a partir da referência. Preservar exatamente o texto e a identidade preto branco laranja. Substituir os ícones genéricos por um esquema gráfico bem desenhado e intuitivo: à esquerda um perfil humano simples e uma onda branca, no centro uma forma compacta representando modelo de voz com padrão sonoro laranja (não chip genérico), à direita um segundo perfil distinto e onda laranja. Setas sutis comunicam transformação. Criar hierarquia limpa, alinhamentos cuidadosos, espaçamento generoso, tipografia legível. Não alterar palavras.",
+      "constraints": [
+        "Preservar texto exatamente, sem erros e sem texto adicional; não inventar resultados ou medições; ondas estilizadas ilustrativas."
+      ]
+    }
+  ]
+}

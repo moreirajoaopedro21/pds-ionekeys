@@ -1,0 +1,58 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_06",
+      "number": 6,
+      "title": "O QUE É RVC?",
+      "job": "prompts/slide_06.json",
+      "out": "origin_image/slide_06.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/rvc_final",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_06.json",
+        "prompt_sha256": "f611be7499bf1d9ef62cd963e5eef80f8d59c778916f69494f074c8551d6f6a6",
+        "dispatched_at": "2026-12-03T03:45:19Z"
+      },
+      "result": {
+        "agent_id": "/root/rvc_final",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a01-a261-71c3-b523-562550455ad2/exec-e0b5e065-f202-4cca-82b3-7f71f1907af3.png",
+        "selected_source_sha256": "9002d87a7c79563156ce8635f6879a7d0136f036a8a687fb963b3cb137279002",
+        "final_image": "origin_image/slide_06.png",
+        "final_image_sha256": "9002d87a7c79563156ce8635f6879a7d0136f036a8a687fb963b3cb137279002",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Nome completo, texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:46:27Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T03:46:27Z"
+}

@@ -1,0 +1,97 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_06",
+      "number": 6,
+      "title": "O QUE É RVC?",
+      "job": "prompts/slide_06.json",
+      "out": "origin_image/slide_06.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/definicao",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_06.json",
+        "prompt_sha256": "b48b62dfc145a303ba34470a23279b1cefcf081044289a72d5159f24d895ddd0",
+        "dispatched_at": "2026-12-03T03:43:08Z"
+      },
+      "result": {
+        "agent_id": "/root/definicao",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239ff-8afa-7601-84bb-b188fd210279/exec-008ad62d-ded4-4ecb-be9c-439866f3b841.png",
+        "selected_source_sha256": "26f1d24fb7902c22b0381fe0953440264b713f5271ee9a82a6e7904f32b7ef9a",
+        "final_image": "origin_image/slide_06.png",
+        "final_image_sha256": "26f1d24fb7902c22b0381fe0953440264b713f5271ee9a82a6e7904f32b7ef9a",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:44:12Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_07",
+      "number": 7,
+      "title": "COMO O VF4S USA O RVC?",
+      "job": "prompts/slide_07.json",
+      "out": "origin_image/slide_07.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/usorvc",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_07.json",
+        "prompt_sha256": "9f5f0c585dc64b973a64092c0a15acfdc51827be0e2a9877fc3b1998a9fad760",
+        "dispatched_at": "2026-12-03T03:43:09Z"
+      },
+      "result": {
+        "agent_id": "/root/usorvc",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239ff-9ca7-7723-90eb-fe4e0edcf607/exec-c6171671-5c69-4dc4-9f63-50b64c1ea729.png",
+        "selected_source_sha256": "47859cf509ef8476ff1601e660839c354150f731c9debcb4fda8d48a8795551c",
+        "final_image": "origin_image/slide_07.png",
+        "final_image_sha256": "47859cf509ef8476ff1601e660839c354150f731c9debcb4fda8d48a8795551c",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:44:13Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T03:44:13Z"
+}
