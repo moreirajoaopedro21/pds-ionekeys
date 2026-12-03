@@ -1,0 +1,107 @@
+{
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "language": "Português brasileiro",
+  "goal": "Pitch VF4S para leigos, claro e com pouco texto",
+  "deck_context": "VF4S é filtro de áudio no OBS para usar conversão de voz RVC com modelo previamente treinado. Não prometer performance ou aceleração.",
+  "style": "Igual à amostra: preto, branco e laranja, títulos grandes, tipografia forte, ícones simples, pouco texto e espaço livre.",
+  "approved_style_reference": {
+    "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "role": "referência de estilo"
+  },
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "slides": [
+    {
+      "number": 1,
+      "title": "SUA VOZ. SEU PERSONAGEM. NO OBS.",
+      "role": "capa",
+      "key_points": [
+        "VF4S",
+        "FILTRO DE VOZ PARA TRANSMISSÕES E GRAVAÇÕES"
+      ],
+      "layout": "Capa marcante com título grande e símbolo de microfone e áudio; poucos elementos.",
+      "constraints": [
+        "Texto exatamente como especificado, português correto. Não inventar texto adicional nem números de slide. Manter estilo da amostra."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "QUEM FAZ O VF4S",
+      "role": "equipe",
+      "key_points": [
+        "João Pedro Moreira",
+        "João Victor Costa",
+        "João Victor Lima",
+        "Murilo Tamura",
+        "Antônio Lucas Moreira"
+      ],
+      "layout": "Cinco retratos e nomes, respeitar a imagem de equipe fornecida.",
+      "required_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-img/01b-equipe.png",
+          "role": "imagem de equipe original; preservar exatamente retratos, ordem e nomes",
+          "fidelity": "strict input asset"
+        }
+      ],
+      "constraints": [
+        "Texto exatamente como especificado, português correto. Não inventar texto adicional nem números de slide. Manter estilo da amostra."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "UMA VOZ DIFERENTE. NO OBS QUE VOCÊ JÁ USA.",
+      "role": "problema e proposta",
+      "key_points": [
+        "MENOS ETAPAS",
+        "MAIS POSSIBILIDADES PARA SEU PERSONAGEM"
+      ],
+      "layout": "Apresente visualmente microfone e filtro dentro de janela estilizada do OBS; sem afirmações de resultados medidos.",
+      "constraints": [
+        "Texto exatamente como especificado, português correto. Não inventar texto adicional nem números de slide. Manter estilo da amostra."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "OUÇA A DIFERENÇA",
+      "role": "demonstração",
+      "key_points": [
+        "VOZ ORIGINAL",
+        "VOZ CONVERTIDA"
+      ],
+      "layout": "Dois ícones sonoros claros lado a lado antes e depois, deixar espaço visual para apresentação demonstrar áudio real; não inventar interface, métricas nem áudio.",
+      "constraints": [
+        "Texto exatamente como especificado, português correto. Não inventar texto adicional nem números de slide. Manter estilo da amostra."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "COMO A VOZ MUDA?",
+      "sample_approved": true,
+      "constraints": [
+        "Texto exatamente como especificado, português correto. Não inventar texto adicional nem números de slide. Manter estilo da amostra."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "DA SUA VOZ À TRANSMISSÃO",
+      "role": "como usar",
+      "key_points": [
+        "ADICIONE O FILTRO",
+        "ESCOLHA UMA VOZ",
+        "TESTE NO OBS"
+      ],
+      "layout": "Três passos visuais claros, ícones de filtro, perfil de voz e microfone, sem detalhes técnicos; encerramento.",
+      "constraints": [
+        "Texto exatamente como especificado, português correto. Não inventar texto adicional nem números de slide. Manter estilo da amostra."
+      ]
+    }
+  ]
+}

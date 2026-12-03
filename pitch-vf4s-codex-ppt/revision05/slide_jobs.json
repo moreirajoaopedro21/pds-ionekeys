@@ -1,0 +1,58 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_05",
+      "number": 5,
+      "title": "A MESMA FALA. OUTRO TIMBRE.",
+      "job": "prompts/slide_05.json",
+      "out": "origin_image/slide_05.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/timbre",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_05.json",
+        "prompt_sha256": "64cc194c514443bc2c139b09dba018734c0cb6b28025b7ef753844834031fb82",
+        "dispatched_at": "2026-12-03T03:17:57Z"
+      },
+      "result": {
+        "agent_id": "/root/timbre",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239e8-945b-7881-a343-fbd73566164a/exec-a45d0ece-0db3-4639-ac21-193145d24690.png",
+        "selected_source_sha256": "7edd70d34226fad044b7932a30164202e2adaa7fed74678762759dbcf7ed0f42",
+        "final_image": "origin_image/slide_05.png",
+        "final_image_sha256": "7edd70d34226fad044b7932a30164202e2adaa7fed74678762759dbcf7ed0f42",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto legível; ondas indicadas como ilustrativas.",
+        "recorded_at": "2026-12-03T03:18:54Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T03:18:54Z"
+}

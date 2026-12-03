@@ -1,0 +1,58 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_04",
+      "number": 4,
+      "title": "O QUE É RVC?",
+      "job": "prompts/slide_04.json",
+      "out": "origin_image/slide_04.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/novorvc",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_04.json",
+        "prompt_sha256": "e1ff4e3b941cfbf2602eefc1f3a7021b14eccfce7c56e5ba323a3c0ee863f376",
+        "dispatched_at": "2026-12-03T03:16:08Z"
+      },
+      "result": {
+        "agent_id": "/root/novorvc",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239e6-cfdc-7dc2-8baf-14cdc9481c88/exec-390b9a1b-0b50-452c-bcc3-1c775b45d6e9.png",
+        "selected_source_sha256": "fc74fd84fcfcf29ea3244d7a6ed3c333531a48db741662cdca840b9d7b17933a",
+        "final_image": "origin_image/slide_04.png",
+        "final_image_sha256": "fc74fd84fcfcf29ea3244d7a6ed3c333531a48db741662cdca840b9d7b17933a",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:16:51Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T03:16:51Z"
+}

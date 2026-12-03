@@ -1,0 +1,58 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_06",
+      "number": 6,
+      "title": "COMO O RVC MUDA A VOZ?",
+      "job": "prompts/slide_06.json",
+      "out": "origin_image/slide_06.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/rvc",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_06.json",
+        "prompt_sha256": "0396736cacacca0ae96656e9a88975a01d522c9c08cdb2526b2030cf350e3c31",
+        "dispatched_at": "2026-12-03T03:39:17Z"
+      },
+      "result": {
+        "agent_id": "/root/rvc",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239fc-1b8f-7461-b348-876176179abd/exec-b0cfe565-cf06-4fba-864d-b0b83c1896aa.png",
+        "selected_source_sha256": "da42786c384938959a158c8b8553c46e076bba5e4561d134bb082838bf013b11",
+        "final_image": "origin_image/slide_06.png",
+        "final_image_sha256": "da42786c384938959a158c8b8553c46e076bba5e4561d134bb082838bf013b11",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:40:28Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T03:40:28Z"
+}

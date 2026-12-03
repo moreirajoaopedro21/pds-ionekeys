@@ -1,0 +1,229 @@
+{
+  "run_status": "blocked",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_01",
+      "number": 1,
+      "title": "SUA VOZ. SEU PERSONAGEM. NO OBS.",
+      "job": "prompts/slide_01.json",
+      "out": "origin_image/slide_01.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide01",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_01.json",
+        "prompt_sha256": "b61614ad421f59ad4fb7933ddfe45a4900ca08b68ea2fdc2f665a3c8082db4e2",
+        "dispatched_at": "2026-12-03T03:12:21Z"
+      },
+      "result": {
+        "agent_id": "/root/slide01",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239e3-4f24-7363-a9f9-f488a3d9ad7a/exec-b94b43b4-ac93-4e67-bb18-4597eb20a1df.png",
+        "selected_source_sha256": "4abd3928585714bef3ec4a47235d4d04f56539819805de7b444ae70803b7f7e6",
+        "final_image": "origin_image/slide_01.png",
+        "final_image_sha256": "4abd3928585714bef3ec4a47235d4d04f56539819805de7b444ae70803b7f7e6",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:12:58Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_02",
+      "number": 2,
+      "title": "QUEM FAZ O VF4S",
+      "job": "prompts/slide_02.json",
+      "out": "origin_image/slide_02.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+          "role": "referência de estilo"
+        },
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-img/01b-equipe.png",
+          "role": "imagem de equipe original; preservar exatamente retratos, ordem e nomes",
+          "fidelity": "strict input asset"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "blocked",
+      "dispatch": {
+        "agent_id": "/root/slide02",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_02.json",
+        "prompt_sha256": "ea58240547326d8cf4c62a2e27ce895c2808ac4db7c4b95e27ca837a109d2d5f",
+        "dispatched_at": "2026-12-03T03:12:21Z"
+      },
+      "result": null,
+      "blocker": {
+        "agent_id": "/root/slide02",
+        "reason": "Gerador alterou detalhes das fotos originais exigidas no slide da equipe.",
+        "blocked_at": "2026-12-03T03:13:38Z"
+      }
+    },
+    {
+      "slide_id": "slide_03",
+      "number": 3,
+      "title": "UMA VOZ DIFERENTE. NO OBS QUE VOCÊ JÁ USA.",
+      "job": "prompts/slide_03.json",
+      "out": "origin_image/slide_03.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide03",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_03.json",
+        "prompt_sha256": "a5e12e763b71fa2306289f0833e635ad276b79e307cafd8d86e7d4c65f70555f",
+        "dispatched_at": "2026-12-03T03:12:21Z"
+      },
+      "result": {
+        "agent_id": "/root/slide03",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239e3-713e-7893-959c-40b681445e6a/exec-14074d6c-5f32-4906-a5a7-6227dd2c2ea0.png",
+        "selected_source_sha256": "728bad644d297c52b295f6c75cefdd3c757c51d03733cd92f8980f205bd23a2c",
+        "final_image": "origin_image/slide_03.png",
+        "final_image_sha256": "728bad644d297c52b295f6c75cefdd3c757c51d03733cd92f8980f205bd23a2c",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:13:17Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_04",
+      "number": 4,
+      "title": "OUÇA A DIFERENÇA",
+      "job": "prompts/slide_04.json",
+      "out": "origin_image/slide_04.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide04",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_04.json",
+        "prompt_sha256": "11c269a3da619afc08758b5cee56ef8a7a198601baba134fbb498451913f560d",
+        "dispatched_at": "2026-12-03T03:12:53Z"
+      },
+      "result": {
+        "agent_id": "/root/slide04",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239e3-ec44-7bd1-bcfa-507a15094bc8/exec-fd2d6687-4e05-4b03-88bc-8d95838cb561.png",
+        "selected_source_sha256": "1c00720e262ddffe1c55fabb874d2b59b221017596c331157f780dc201d8cb4b",
+        "final_image": "origin_image/slide_04.png",
+        "final_image_sha256": "1c00720e262ddffe1c55fabb874d2b59b221017596c331157f780dc201d8cb4b",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos; áudio demonstrado separadamente.",
+        "recorded_at": "2026-12-03T03:13:38Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_05",
+      "number": 5,
+      "title": "COMO A VOZ MUDA?",
+      "job": "prompts/slide_05.json",
+      "out": "origin_image/slide_05.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "accepted",
+      "dispatch": null,
+      "result": {
+        "final_image": "origin_image/slide_05.png",
+        "accepted_sample": true
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_06",
+      "number": 6,
+      "title": "DA SUA VOZ À TRANSMISSÃO",
+      "job": "prompts/slide_06.json",
+      "out": "origin_image/slide_06.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide06",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_06.json",
+        "prompt_sha256": "3f016533930244407a19a7978293719829b8e3105158e31363e8b06cdb325b54",
+        "dispatched_at": "2026-12-03T03:13:11Z"
+      },
+      "result": {
+        "agent_id": "/root/slide06",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239e4-307a-77a3-96dd-29a52ae1fc09/exec-1b46eeae-77fd-41d9-bfef-d0fc64f5d15a.png",
+        "selected_source_sha256": "bb4e0b98efbab7ae699b36bbf11a2dd5d673abed2879c97f7271fa6e5528b7bc",
+        "final_image": "origin_image/slide_06.png",
+        "final_image_sha256": "bb4e0b98efbab7ae699b36bbf11a2dd5d673abed2879c97f7271fa6e5528b7bc",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:13:56Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T03:13:56Z"
+}

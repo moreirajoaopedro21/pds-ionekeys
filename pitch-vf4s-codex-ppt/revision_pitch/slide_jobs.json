@@ -1,0 +1,136 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_03",
+      "number": 3,
+      "title": "MUDAR A VOZ PODE SER COMPLICADO",
+      "job": "prompts/slide_03.json",
+      "out": "origin_image/slide_03.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_04.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/problema",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_03.json",
+        "prompt_sha256": "46451a48f1abbdab3f73250128ee5ca3d5fc6c98ae594ef9f919c24176f166a7",
+        "dispatched_at": "2026-12-03T03:35:55Z"
+      },
+      "result": {
+        "agent_id": "/root/problema",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239f8-e039-7f73-a118-10aecd42b240/exec-aac82b85-e39e-4767-9395-e593f1b9f707.png",
+        "selected_source_sha256": "2effe6d2311e7c5db3955c62d03cbe4dffe9ff89fb5df8ecfb92b4d7fb56380b",
+        "final_image": "origin_image/slide_03.png",
+        "final_image_sha256": "2effe6d2311e7c5db3955c62d03cbe4dffe9ff89fb5df8ecfb92b4d7fb56380b",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:36:29Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_04",
+      "number": 4,
+      "title": "A VOZ DO PERSONAGEM DENTRO DO OBS",
+      "job": "prompts/slide_04.json",
+      "out": "origin_image/slide_04.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_04.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/proposta",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_04.json",
+        "prompt_sha256": "cdd6c934e0d85d5270ffb1ad9e180d4c2b048b344df7904eeb91877fbd25df69",
+        "dispatched_at": "2026-12-03T03:35:55Z"
+      },
+      "result": {
+        "agent_id": "/root/proposta",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239f8-f057-7780-b6b6-a675ed7781f1/exec-5e70bb3d-080d-4ff6-bf02-265d5b80dc13.png",
+        "selected_source_sha256": "16badb4b2d1c0d7d0d998a20d10083530cedbbea2cb87f0874b7c5e1f5d5d026",
+        "final_image": "origin_image/slide_04.png",
+        "final_image_sha256": "16badb4b2d1c0d7d0d998a20d10083530cedbbea2cb87f0874b7c5e1f5d5d026",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:36:52Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_05",
+      "number": 5,
+      "title": "PARA QUEM CRIA E INTERPRETA",
+      "job": "prompts/slide_05.json",
+      "out": "origin_image/slide_05.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_04.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/publico",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_05.json",
+        "prompt_sha256": "3a87132c21876e1b57cf5a09e4adced1232f5b7ad7b96fdc73c05a8c65b708f8",
+        "dispatched_at": "2026-12-03T03:35:56Z"
+      },
+      "result": {
+        "agent_id": "/root/publico",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239f8-ff65-7f22-933c-b5df450e4a88/exec-78cb302c-5baa-41fa-a353-b897ccedfbda.png",
+        "selected_source_sha256": "2e748e7d8bf1cfd3a7bac22dc9e481a8a6fd8351b240f9bd31309b5942cb1bf9",
+        "final_image": "origin_image/slide_05.png",
+        "final_image_sha256": "2e748e7d8bf1cfd3a7bac22dc9e481a8a6fd8351b240f9bd31309b5942cb1bf9",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e estilo conferidos.",
+        "recorded_at": "2026-12-03T03:36:52Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T03:36:52Z"
+}

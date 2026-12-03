@@ -1,0 +1,58 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_04",
+      "number": 4,
+      "title": "RVC: SUA FALA, OUTRO TIMBRE",
+      "job": "prompts/slide_04.json",
+      "out": "origin_image/slide_04.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/juntar",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_04.json",
+        "prompt_sha256": "535b7ba920f5532869b54689e0b36c8c492a2499a2c09ddf5dcf84f300c73874",
+        "dispatched_at": "2026-12-03T03:28:00Z"
+      },
+      "result": {
+        "agent_id": "/root/juntar",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a239f1-ca84-78b1-ae1f-f040b0c0cf4c/exec-21c95e16-4ebd-43d1-9fd4-a933d231bfa8.png",
+        "selected_source_sha256": "178f1f6ef94a570488e0aacb7b22a29b9dfb4eaf4aa8e94d1b54e55b0408f430",
+        "final_image": "origin_image/slide_04.png",
+        "final_image_sha256": "178f1f6ef94a570488e0aacb7b22a29b9dfb4eaf4aa8e94d1b54e55b0408f430",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto legível, ondas ilustrativas.",
+        "recorded_at": "2026-12-03T03:28:56Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T03:28:56Z"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "blocked",
+  "history": [
+    {
+      "from": "created",
+      "to": "jobs_prepared",
+      "at": "2026-12-03T03:12:03Z",
+      "note": "prepared slide prompt jobs"
+    },
+    {
+      "from": "jobs_prepared",
+      "to": "slides_dispatched",
+      "at": "2026-12-03T03:13:12Z",
+      "note": "all slide jobs dispatched"
+    },
+    {
+      "from": "slides_dispatched",
+      "to": "blocked",
+      "at": "2026-12-03T03:13:38Z",
+      "note": "slide_02: Gerador alterou detalhes das fotos originais exigidas no slide da equipe."
+    }
+  ],
+  "updated_at": "2026-12-03T03:13:38Z"
+}
