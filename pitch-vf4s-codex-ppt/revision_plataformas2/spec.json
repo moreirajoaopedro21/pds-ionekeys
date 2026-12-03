@@ -1,0 +1,39 @@
+{
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "language": "Português brasileiro",
+  "goal": "Pitch VF4S para leigos, claro e com pouco texto",
+  "deck_context": "VF4S é filtro de áudio no OBS para usar conversão de voz RVC com modelo previamente treinado. Não prometer performance ou aceleração.",
+  "style": "Igual à amostra: preto, branco e laranja, títulos grandes, tipografia forte, ícones simples, pouco texto e espaço livre.",
+  "approved_style_reference": {
+    "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+    "role": "referência de estilo"
+  },
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "slides": [
+    {
+      "number": 8,
+      "title": "SUA VOZ VAI MAIS LONGE.",
+      "role": "possibilidades",
+      "key_points": [
+        "YOUTUBE",
+        "TWITCH",
+        "DISCORD",
+        "GRAVAÇÕES",
+        "DISCORD: REQUER CONFIGURAÇÃO ADICIONAL DE ÁUDIO"
+      ],
+      "layout": "Criar slide elegante e atraente, fundo preto e branco com laranja. Título grande no alto. Uma onda sonora laranja horizontal sutil conecta visualmente quatro destinos em linha: YouTube, Twitch, Discord, gravações, cada um com ícone simples e nome legível. Discord tem asterisco e rodapé discreto, mas legível: DISCORD: REQUER CONFIGURAÇÃO ADICIONAL DE ÁUDIO. Respeitar marca, não criar texto extra, não mostrar rótulos falsos ou alegar integração direta. Mais espaço negativo, sem caixas pesadas ou diagrama complicado.",
+      "constraints": [
+        "Português correto, fonte legível, fundo preto e destaques branco e laranja, estilo fiel à referência."
+      ]
+    }
+  ]
+}

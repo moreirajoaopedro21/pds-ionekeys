@@ -1,0 +1,58 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_08",
+      "number": 8,
+      "title": "SUA VOZ VAI MAIS LONGE.",
+      "job": "prompts/slide_08.json",
+      "out": "origin_image/slide_08.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_06.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/plataformas_visual",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_08.json",
+        "prompt_sha256": "a2f438ee619bca036fa8e797ac956c5cdc89a3f7ba0ef053d790332fb29d63ac",
+        "dispatched_at": "2026-12-03T04:17:22Z"
+      },
+      "result": {
+        "agent_id": "/root/plataformas_visual",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a1e-f202-78a2-8388-9bfcd5b32d68/exec-933aafcf-a07b-477c-84ee-fe94691c4aff.png",
+        "selected_source_sha256": "804f2601404ac9c917d65f52a106a212f28c4785ce774416110a41137b82f563",
+        "final_image": "origin_image/slide_08.png",
+        "final_image_sha256": "804f2601404ac9c917d65f52a106a212f28c4785ce774416110a41137b82f563",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e condição do Discord conferidos.",
+        "recorded_at": "2026-12-03T04:18:33Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T04:18:33Z"
+}

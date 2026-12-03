@@ -1,0 +1,58 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_08",
+      "number": 8,
+      "title": "SUA VOZ EM MAIS LUGARES",
+      "job": "prompts/slide_08.json",
+      "out": "origin_image/slide_08.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_08.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/plataformas",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_08.json",
+        "prompt_sha256": "abc9b54aadd5b0c1c2f40df726e7384a029ceb7d0a9714faeb1bd80e1fb02664",
+        "dispatched_at": "2026-12-03T04:15:23Z"
+      },
+      "result": {
+        "agent_id": "/root/plataformas",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a1d-2336-7222-9652-79f3dbe7b66c/exec-e1cb104a-7d7c-465a-8bf7-ecebab17e362.png",
+        "selected_source_sha256": "51266117d09f22c7be19e80dc36e05396cd47769ebeaeaf8ca85770a7d0ac0bd",
+        "final_image": "origin_image/slide_08.png",
+        "final_image_sha256": "51266117d09f22c7be19e80dc36e05396cd47769ebeaeaf8ca85770a7d0ac0bd",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Plataformas e condição de áudio conferidas.",
+        "recorded_at": "2026-12-03T04:16:26Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T04:16:26Z"
+}

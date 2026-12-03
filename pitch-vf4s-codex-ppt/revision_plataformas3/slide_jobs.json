@@ -1,0 +1,58 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_08",
+      "number": 8,
+      "title": "SEU CONTEÚDO EM MAIS LUGARES",
+      "job": "prompts/slide_08.json",
+      "out": "origin_image/slide_08.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_08.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/plataformas_mais",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_08.json",
+        "prompt_sha256": "cc6fb3a6a18cd6802907e2f476d1006ea99b67460530550072d67a331388235b",
+        "dispatched_at": "2026-12-03T04:20:56Z"
+      },
+      "result": {
+        "agent_id": "/root/plataformas_mais",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a22-2f54-75a3-9bbf-eea2d9e36bec/exec-0afbdb7b-5488-47e4-8ad0-94f0d9a1776c.png",
+        "selected_source_sha256": "e0e84271355b20a24566f2e529c4f20cd08014eaf1a84aa4a330de39e9129473",
+        "final_image": "origin_image/slide_08.png",
+        "final_image_sha256": "e0e84271355b20a24566f2e529c4f20cd08014eaf1a84aa4a330de39e9129473",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e contextualização conferidos.",
+        "recorded_at": "2026-12-03T04:22:00Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T04:22:00Z"
+}

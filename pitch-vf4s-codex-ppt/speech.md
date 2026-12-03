@@ -30,9 +30,9 @@ O VF4S leva essa tecnologia para dentro do OBS. Depois de instalar o filtro e pr
 
 Nesta versão, a conversão usa o processador do computador. O resultado pode ter atraso ou falhas, dependendo da máquina; por isso, é importante testar antes de entrar ao vivo.
 
-## Slide 8: Uma voz, várias possibilidades
+## Slide 8: Seu conteúdo em mais lugares
 
-Como a voz convertida volta ao OBS, ela pode fazer parte de uma transmissão ao vivo ou de um vídeo gravado no programa. A mesma configuração pode ser usada na produção de conteúdo em que o OBS recebe e processa aquele áudio.
+A voz convertida pode fazer parte de transmissões feitas pelo OBS, como lives no YouTube e na Twitch. A pessoa também pode gravar vídeos no OBS e compartilhá-los em espaços como YouTube, TikTok e Discord. Assim, um personagem criado para uma transmissão pode aparecer em outros conteúdos e alcançar mais gente.
 
 ## Slide 9: Dê voz à sua criatividade
 
