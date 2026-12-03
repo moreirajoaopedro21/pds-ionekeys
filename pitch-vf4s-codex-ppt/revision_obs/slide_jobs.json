@@ -1,0 +1,58 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "pitch-vf4s-codex-ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default",
+    "prompt_source": "amostra revisada slide 05",
+    "input_context_preparation": "view_image e referenced_image_paths",
+    "approved_sample_path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_05.png",
+    "handoff_rule": "usar mesmo backend e imagens de referência"
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_03",
+      "number": 3,
+      "title": "O QUE É O OBS?",
+      "job": "prompts/slide_03.json",
+      "out": "origin_image/slide_03.png",
+      "input_images": [
+        {
+          "path": "/run/media/HDD/Projects/pds/pitch-vf4s-codex-ppt/origin_image/slide_03.png",
+          "role": "referência de estilo"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/explicaobs",
+        "agent_nickname": null,
+        "prompt": "prompts/slide_03.json",
+        "prompt_sha256": "9423b61c09d8a4e95713f11492fa6cba60592e33964cb1ea21c101898d292015",
+        "dispatched_at": "2026-12-03T04:52:41Z"
+      },
+      "result": {
+        "agent_id": "/root/explicaobs",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/nayetdet/.codex/generated_images/01a23a3f-4615-71a0-829a-e046e6472e1f/exec-4f940937-f5a1-400c-88fd-c2efb2a05d4b.png",
+        "selected_source_sha256": "09ec614164de6259ca3126153f7356d95ece83ca576be16d9686ebd96211038d",
+        "final_image": "origin_image/slide_03.png",
+        "final_image_sha256": "09ec614164de6259ca3126153f7356d95ece83ca576be16d9686ebd96211038d",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Texto e conteúdo conferidos.",
+        "recorded_at": "2026-12-03T04:53:46Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-12-03T04:53:46Z"
+}
