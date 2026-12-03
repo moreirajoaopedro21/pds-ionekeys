@@ -1,39 +1,39 @@
-## Slide 1: Sua voz. Seu personagem. No OBS.
+## Slide 1: VF4S
 
-Imagine interpretar um personagem numa transmissão e poder experimentar uma voz diferente enquanto fala normalmente ao microfone. Essa é a ideia do VF4S: um filtro de voz para quem usa o OBS para transmitir ou gravar.
+Imagine interpretar um personagem numa live e poder dar uma voz própria a ele, falando normalmente ao microfone e usando o OBS que você já conhece. Essa é a ideia do VF4S: um filtro de conversão de voz para transmissões e gravações.
 
 ## Slide 2: Quem faz o VF4S
 
-O VF4S foi desenvolvido por João Pedro Moreira, João Victor Costa, João Victor Lima, Murilo Tamura e Antônio Lucas Moreira. Agora vamos mostrar o que motivou o projeto e como ele funciona.
+O VF4S foi desenvolvido por João Pedro Moreira, João Victor Costa, João Victor Lima, Murilo Tamura e Antônio Lucas Moreira. Nós criamos o projeto pensando em como levar mais possibilidades de voz para quem produz conteúdo.
 
 ## Slide 3: O problema
 
-Muitos criadores já conhecem o OBS e usam a ferramenta para preparar transmissões e gravações. Mas mudar a voz pode exigir abrir outro programa e configurar uma entrada de áudio virtual. Essas etapas extras podem deixar a preparação mais complicada.
+Muitos criadores já usam o OBS para preparar suas transmissões e gravações. Mas, para mudar a voz, pode ser necessário abrir outro programa e configurar uma entrada de áudio virtual. Cada etapa extra torna a preparação mais trabalhosa e abre espaço para dúvidas ou erros de configuração.
 
 ## Slide 4: Nossa proposta
 
-O VF4S leva a conversão de voz para dentro do OBS, como um filtro de áudio. A pessoa pode escolher um modelo de voz e experimentar uma voz diferente no mesmo ambiente em que prepara a transmissão ou a gravação.
+Com o VF4S, a conversão de voz fica disponível como um filtro dentro do próprio OBS. A pessoa adiciona o filtro à fonte de áudio e escolhe um modelo de voz já treinado. Assim, pode experimentar uma voz diferente no mesmo ambiente em que prepara seu conteúdo.
 
 ## Slide 5: Para quem
 
-Pensamos em quem transmite jogos e interpreta personagens, e também em quem grava histórias, esquetes ou narrações. Por exemplo, uma pessoa pode experimentar uma voz para dar vida a um personagem enquanto fala normalmente ao microfone.
+Pensamos principalmente em streamers que interpretam personagens, por exemplo em jogos. O VF4S também pode interessar a criadores que gravam histórias, esquetes ou narrações e querem experimentar outra voz para suas produções.
 
 ## Slide 6: O que é RVC?
 
-RVC significa Retrieval-based Voice Conversion. É uma tecnologia que usa inteligência artificial para converter uma voz. Ela trabalha com um modelo treinado com exemplos de uma voz, para aproximar o timbre de quem está falando ao timbre escolhido.
+RVC significa Retrieval-based Voice Conversion. É uma tecnologia de inteligência artificial para conversão de voz. Ela usa um modelo já treinado com exemplos de uma voz para aproximar o timbre de quem fala ao da voz escolhida.
 
-Timbre é o que ajuda a gente a reconhecer uma voz e diferenciá-la de outra. O RVC considera características da fala e seu tom, incluindo variações entre graves e agudos. O objetivo é manter o que a pessoa disse enquanto muda as características da voz. O modelo já está treinado antes do uso.
+Pense assim: você diz uma frase com a sua voz, e o RVC usa o modelo escolhido para gerar essa fala com características de outra voz. Timbre é aquilo que ajuda a distinguir uma voz de outra. A tecnologia também considera o tom da fala, incluindo suas variações entre graves e agudos. O objetivo é mudar as características da voz enquanto mantém o que foi dito.
 
 ## Slide 7: Como o VF4S usa o RVC?
 
-O VF4S coloca essa conversão dentro do OBS. Depois de instalar o filtro e preparar os recursos necessários, a pessoa o adiciona à fonte de áudio e escolhe um modelo de voz já treinado. Ela fala ao microfone, o áudio é convertido no computador e volta ao OBS para a transmissão ou gravação.
+O VF4S leva essa tecnologia para dentro do OBS. Depois de instalar o filtro e preparar os recursos necessários, a pessoa escolhe um modelo já treinado e fala ao microfone. O áudio é convertido no próprio computador e volta ao OBS.
 
-Na versão atual, a conversão usa o processador do computador. Dependendo da máquina, pode haver atraso ou falhas no áudio, então é importante testar a cena antes de entrar ao vivo. E onde essa voz pode ser usada?
+Nesta versão, a conversão usa o processador do computador. O resultado pode ter atraso ou falhas, dependendo da máquina; por isso, é importante testar antes de entrar ao vivo.
 
 ## Slide 8: Uma voz, várias possibilidades
 
-Como o filtro atua no áudio dentro do OBS, a voz convertida pode fazer parte tanto de uma transmissão ao vivo quanto de uma gravação feita por ele. Isso abre espaço para interpretar personagens em jogos, contar histórias e criar vídeos usando a mesma ferramenta em que o conteúdo é preparado.
+Como a voz convertida volta ao OBS, ela pode fazer parte de uma transmissão ao vivo ou de um vídeo gravado no programa. A mesma configuração pode ser usada na produção de conteúdo em que o OBS recebe e processa aquele áudio.
 
 ## Slide 9: Dê voz à sua criatividade
 
-O VF4S une a criatividade de quem interpreta à conversão de voz dentro do OBS. A proposta é que a pessoa possa dar voz ao seu personagem sem sair do ambiente em que já prepara seu conteúdo. Obrigado!
+Com o VF4S, a voz também pode fazer parte da criação do seu personagem — dentro do OBS, onde a sua história já acontece. Obrigado!
